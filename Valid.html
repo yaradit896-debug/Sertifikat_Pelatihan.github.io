@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikat BTCLS - David Aditia</title>
+    <style>
+        @page { size: A4 landscape; margin: 0; }
+        body { font-family: 'Times New Roman', serif; margin: 0; padding: 0; background-color: #f0f0f0; }
+        
+        .certificate-container {
+            width: 297mm;
+            height: 210mm;
+            padding: 20mm;
+            box-sizing: border-box;
+            background: white;
+            position: relative;
+            border: 15px solid #1a3c6c;
+            outline: 5px solid #d4af37;
+            outline-offset: -10px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .header h1 { color: #1a3c6c; margin: 0; font-size: 45px; text-transform: uppercase; }
+        .header h2 { margin: 5px 0; font-size: 20px; font-weight: normal; }
+        .cert-number { font-weight: bold; margin-bottom: 20px; border-bottom: 2px solid #333; display: inline-block; }
+
+        .recipient-section { margin-top: 10px; }
+        .recipient-name { font-size: 32px; font-weight: bold; color: #1a3c6c; text-decoration: underline; margin: 10px 0; }
+        .recipient-info { font-size: 18px; margin-bottom: 5px; }
+
+        .course-info { margin: 20px 0; font-size: 19px; line-height: 1.5; padding: 0 50px; }
+        .highlight { font-weight: bold; font-style: italic; }
+
+        .footer { margin-top: 20px; width: 100%; display: flex; justify-content: space-around; align-items: flex-end; }
+        .signature { width: 200px; border-top: 1px solid #333; padding-top: 5px; font-weight: bold; }
+
+        /* Halaman Belakang (Mata Pelajaran) */
+        .page-break { page-break-before: always; }
+        .syllabus-table { width: 90%; border-collapse: collapse; margin-top: 20px; font-size: 14px; }
+        .syllabus-table th, .syllabus-table td { border: 1px solid #333; padding: 8px; text-align: left; }
+        .syllabus-table th { background-color: #f2f2f2; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <!-- HALAMAN DEPAN -->
+    <div class="certificate-container">
+        <div class="header">
+            <h1>SERTIFIKAT</h1>
+            <h2>Pelatihan Tenaga Kesehatan</h2>
+            <div class="cert-number">Nomor: KT.03.02/F/5960089/SER/2026</div>
+        </div>
+
+        <div class="recipient-section">
+            <p style="font-size: 20px; margin: 0;">Diberikan kepada:</p>
+            <div class="recipient-name">David Aditia</div>
+            <div class="recipient-info">NIK: 3301040701970005  </div>
+        </div>
+
+        <div class="course-info">
+            Telah mengikuti <span class="highlight">Pelatihan Basic Trauma Cardiac Life Support (BTCLS) Angkatan 5</span> sebagai <b>Peserta</b> yang diselenggarakan oleh <b>RSAB Harapan Kita</b> pada tanggal 16 Juni 2026 s/d 21 Juni 2026 dengan jumlah 55 jam pelajaran senilai <b>15 Satuan Kredit Profesi (SKP)</b>.
+        </div>
+
+        <div class="footer">
+            <div>
+                <p>Jakarta, 21 Juni 2026</p>
+                <div style="height: 80px;"></div>
+                <div class="signature">Panitia Penyelenggara</div>
+            </div>
+            <div>
+                <div style="height: 100px;"></div>
+                <div class="signature">Direktur RSAB Harapan Kita</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HALAMAN BELAKANG (DAFTAR MATA PELAJARAN) -->
+    <div class="certificate-container page-break">
+        <h3>DAFTAR MATA PELAJARAN</h3>
+        <table class="syllabus-table">
+            <thead>
+                <tr>
+                    <th style="width: 50px;">No</th>
+                    <th>Mata Pelajaran</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Etik dan Aspek Legal Keperawatan Gawat Darurat</td></tr>
+                <tr><td>2</td><td>Building Learning Commitment (BLC)</td></tr>
+                <tr><td>3</td><td>Bantuan Hidup Dasar (BHD)</td></tr>
+                <tr><td>4</td><td>Sistem Penanggulangan Gawat Darurat Terpadu (SPGDT)</td></tr>
+                <tr><td>5</td><td>Anti Korupsi</td></tr>
+                <tr><td>6</td><td>Triage Pasien</td></tr>
+                <tr><td>7</td><td>Penilaian dan Penatalaksanaan Awal (Initial Assessment)</td></tr>
+                <tr><td>8</td><td>Penatalaksanaan Pasien dengan Gangguan Jalan Napas dan Pernapasan (Airway and Breathing)</td></tr>
+                <tr><td>9</td><td>Penatalaksanaan Pasien Akibat Trauma Kepala dan Spinal, Thorak dan Abdomen, Musculoskeletal dan Luka Bakar</td></tr>
+                <tr><td>10</td><td>Penatalaksanaan Pasien dengan Gangguan Sirkulasi</td></tr>
+                <tr><td>11</td><td>Penatalaksanaan Kegawatdaruratan Kardiovaskuler</td></tr>
+                <tr><td>12</td><td>Evakuasi dan Transportasi</td></tr>
+                <tr style="font-weight: bold; background: #eee;">
+                    <td colspan="1" style="text-align: center;">TOTAL</td>
+                    <td>55 Jam Pelajaran (15 SKP)</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
